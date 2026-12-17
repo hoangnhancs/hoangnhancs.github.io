@@ -214,11 +214,13 @@
             <h3 class="skill-card__title">Backend Development</h3>
           </div>
           <div class="skill-tags">
-            <span class="skill-tag">C# (.NET 8)</span>
+            <span class="skill-tag">C# (.NET 8/9)</span>
             <span class="skill-tag">ASP.NET Core</span>
             <span class="skill-tag">Entity Framework Core</span>
             <span class="skill-tag">SQL Server</span>
             <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">YARP Gateway</span>
             <span class="skill-tag">Redis Caching</span>
             <span class="skill-tag">RabbitMQ</span>
             <span class="skill-tag">gRPC</span>
@@ -268,7 +270,11 @@
           <div class="skill-tags">
             <span class="skill-tag">Git & GitHub</span>
             <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Azure Container Apps</span>
+            <span class="skill-tag">Azure Key Vault</span>
+            <span class="skill-tag">Bicep (IaC)</span>
             <span class="skill-tag">GitHub Actions</span>
+            <span class="skill-tag">xUnit</span>
             <span class="skill-tag">Postman</span>
           </div>
         </div>
@@ -373,7 +379,7 @@
             <div class="mockup-screen">
               <div class="mockup-navbar">
                 <div class="mockup-dots"><span></span><span></span><span></span></div>
-                <div class="mockup-address">e-commerce-microservices.dev</div>
+                <div class="mockup-address">shop.ec.io.vn</div>
               </div>
               <div class="mockup-content">
                 <div class="mockup-hero-shape"></div>
@@ -389,21 +395,26 @@
             <div class="project-card__badge">Featured Project</div>
             <h3 class="project-card__title">E-commerce Microservices Platform</h3>
             <p class="project-card__desc">
-              An e-commerce platform designed with Microservices architecture, simulating online trading operations with
-              interactive capabilities between sellers and buyers.
+              An e-commerce platform built from 14 microservices behind a YARP API gateway, deployed to Azure Container
+              Apps and running live in production.
             </p>
             <div class="project-card__achievements">
               <h4>Key Achievements:</h4>
               <ul>
-                <li>Designed asynchronous communication between services using RabbitMQ (Event-Driven Architecture).
-                </li>
+                <li>Designed asynchronous communication between services using RabbitMQ (Event-Driven Architecture),
+                  plus gRPC for synchronous service-to-service calls.</li>
                 <li>Integrated Redis caching to reduce database load on PostgreSQL.</li>
-                <li>Handled secure real-time payments with Stripe API and secured with JWT tokens.</li>
+                <li>Handled secure payments with Stripe (signed webhooks routed through the gateway) and secured APIs
+                  with JWT tokens.</li>
+                <li>Provisioned the whole Azure environment as code with Bicep: Container Apps, Container Registry,
+                  Key Vault, and a shared Managed Identity for passwordless image pull and secret access.</li>
+                <li>Automated deployments with GitHub Actions using OIDC login, and added xUnit unit tests.</li>
               </ul>
             </div>
             <div class="project-card__tags">
               <span>ASP.NET
-                Core</span><span>React</span><span>RabbitMQ</span><span>gRPC</span><span>Redis</span><span>PostgreSQL</span>
+                Core</span><span>React</span><span>RabbitMQ</span><span>gRPC</span><span>YARP</span><span>Redis</span><span>PostgreSQL</span><span>Azure
+                Container Apps</span><span>Bicep</span><span>Key Vault</span><span>Docker</span>
             </div>
             <div class="project-card__links">
               <a href="https://github.com/hoangnhancs/TechStoreClient" target="_blank" class="btn btn--sm btn--outline">
