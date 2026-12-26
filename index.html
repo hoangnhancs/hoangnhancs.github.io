@@ -296,23 +296,33 @@
           <div class="timeline__dot"></div>
           <div class="timeline__time">Aug 2024 - Present</div>
           <div class="timeline__content">
-            <h3 class="timeline__role">Software Developer (.NET + React)</h3>
+            <h3 class="timeline__role">Software Engineer (.NET / React)</h3>
             <h4 class="timeline__company">ODH TECHNOLOGY Co.,Ltd</h4>
             <p class="timeline__desc">
-              Contributed to the design and development of Electronic Medical Records (EMR) solutions, including both
-              WinForms desktop applications and web-based systems.
+              Building hospital software across four products: an Electronic Medical Records (EMR) web platform and
+              desktop app, a patient appointment booking API, and a staff appointment portal.
             </p>
             <ul class="timeline__bullets">
-              <li>Developed and maintained RESTful APIs using ASP.NET Core to support CRUD operations and business
-                work-flows</li>
-              <li>Designed and optimized SQL stored procedures to improve system performance and efficiently process
-                business logic</li>
-              <li>Designed and implemented frontend applications using WinForms and ReactJS with Ant Design, creating
-                responsive and user-friendly interfaces</li>
-              <li>Integrated frontend applications with backend APIs to support business requirements and user
-                interactions</li>
-              <li>Implemented asynchronous communication between services using RabbitMQ to improve scalability and
-                reduce service dependencies</li>
+              <li><strong>EMR Web:</strong> migrated legacy WinForms and .NET Framework features to .NET 10 + React,
+                building CQRS REST APIs (MediatR) and screens for record management, borrowing, sharing and reporting.
+                Delivered the record workflow end to end: advanced search, merging, closing, archiving and CA digital
+                signing.</li>
+              <li><strong>Dual-database support:</strong> wrote each stored procedure in both T-SQL (SQL Server) and
+                PL/pgSQL (PostgreSQL), so the same application runs on either database.</li>
+              <li><strong>Integrations and exports:</strong> built XML/JSON record exports, Excel import/export and a
+                DevExpress web report viewer and designer; integrated with the Hospital Information System (HIS) with
+                scheduled sync jobs for patients, visits and catalogs.</li>
+              <li><strong>EMR Desktop:</strong> developed and maintained most medical-record modules in C#, WinForms and
+                DevExpress; built electronic signing with Huion signature-pad devices. Cut print preparation from up to
+                20s to 3s using DevExpress RichEditDocumentServer, and removed an N+1 query on document loading.</li>
+              <li><strong>Appointment Booking API:</strong> designed the database and REST APIs for a microservices
+                backend serving the hospital's citizen mobile app; verified insurance cards through the Vietnam Social
+                Security API; built RabbitMQ background workers for reminders and auto-confirmation; implemented
+                Firebase push notifications and refresh tokens.</li>
+              <li><strong>Appointment Management Portal:</strong> built the staff portal end to end with ASP.NET Core
+                MVC (.NET 8), including schedules and slot capacity, a SignalR real-time call queue, and role- and
+                module-based access control.</li>
+              <li>Wrote xUnit unit tests for the .NET 10 backend services.</li>
             </ul>
           </div>
         </div>
